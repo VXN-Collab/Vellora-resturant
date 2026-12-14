@@ -1,1 +1,286 @@
 
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Vellora | Italiensk gastronomi</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:#101c17;color:#f5eee2;font-family:Arial,sans-serif;line-height:1.7}
+header{background:#101c17;padding:24px;text-align:center}
+.logo{font-family:Georgia,serif;font-size:34px;letter-spacing:8px;color:#d4b77c}
+nav{display:flex;justify-content:center;gap:24px;flex-wrap:wrap;margin-top:12px}
+nav a{color:#d4b77c;text-decoration:none;font-size:12px;letter-spacing:2px}
+.hero{min-height:85vh;background:linear-gradient(#0006,#000b),url('https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1800&q=85') center/cover;display:flex;align-items:center;justify-content:center;text-align:center;padding:30px}
+h1,h2,h3{font-family:Georgia,serif;font-weight:normal}
+h1{font-size:clamp(64px,12vw,130px);letter-spacing:6px;line-height:1.2}
+h2{font-size:42px;margin-bottom:20px}
+h3{font-size:25px}
+.eyebrow{color:#d4b77c;letter-spacing:4px;font-size:12px;text-transform:uppercase;margin-bottom:18px}
+.hero p{margin:20px 0}
+.btn{display:inline-block;background:#d4b77c;color:#101c17;padding:15px 30px;text-decoration:none;border:0;cursor:pointer;font-size:13px;letter-spacing:2px;font-weight:bold;margin:10px 4px}
+.outline{background:transparent;color:#f5eee2;border:1px solid #d4b77c}
+section{padding:80px 24px}
+.container{max-width:1100px;margin:auto}
+.center{text-align:center}
+.about{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
+.about img{width:100%;height:420px;object-fit:cover}
+.light{background:#f1e9da;color:#17251d}
+.light .eyebrow{color:#806334}
+.menu{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:24px;margin-top:35px}
+.dish{background:#fffaf0;border:1px solid #dfd1b9;overflow:hidden}
+.dish img{width:100%;height:220px;object-fit:cover}
+.dish-content{padding:24px}
+.price{color:#806334;font-weight:bold;margin-top:12px}
+.menu-group{max-width:750px;margin:35px auto}
+.menu-group h3{color:#806334;margin-bottom:15px}
+.menu-row{display:flex;justify-content:space-between;gap:20px;padding:18px 0;border-bottom:1px solid #d9cdb8}
+.menu-row p{font-size:14px;color:#555}
+.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:30px}
+.gallery img{width:100%;height:300px;object-fit:cover}
+.booking{background:#182b21}
+form{max-width:650px;margin:30px auto;text-align:left}
+.fields{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+label{display:block;color:#d4b77c;font-size:13px;margin-bottom:6px}
+input,select,textarea{width:100%;padding:14px;background:#101c17;border:1px solid #526052;color:#fff;font-size:16px;border-radius:0;color-scheme:dark}
+textarea{min-height:100px}
+.full{grid-column:1/-1}
+form button{width:100%;margin:20px 0!important}
+#confirmation{display:none;background:#294b36;padding:20px;margin-top:15px;color:#d9f4df}
+.info{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:35px;text-align:center}
+.info h3{color:#d4b77c;margin-bottom:12px}
+footer{padding:40px 20px;text-align:center;background:#09120e;color:#b6b6a8;font-size:13px}
+footer strong{color:#d4b77c;letter-spacing:4px}
+@media(max-width:700px){
+.about{grid-template-columns:1fr}
+.gallery{grid-template-columns:1fr 1fr}
+.gallery img{height:190px}
+section{padding:55px 20px}
+h2{font-size:34px}
+.fields{grid-template-columns:1fr}
+.hero{min-height:75vh}
+}
+</style>
+</head>
+<body>
+
+<header>
+<div class="logo">VELLORA</div>
+<nav>
+<a href="#om">OM OSS</a>
+<a href="#meny">MENY</a>
+<a href="#galleri">GALLERI</a>
+<a href="#boka">BOKA BORD</a>
+</nav>
+</header>
+
+<div class="hero">
+<div>
+<div class="eyebrow">Italiensk gastronomi · Stockholm</div>
+<h1>Vellora</h1>
+<p>Smaker som förenar.<br>Stunder som stannar kvar.</p>
+<a class="btn" href="#boka">BOKA BORD</a>
+<a class="btn outline" href="#meny">UPPTÄCK MENYN</a>
+</div>
+</div>
+
+<section id="om">
+<div class="container about">
+<img src="https://images.unsplash.com/photo-1552566626-52f8b828add9?auto=format&fit=crop&w=1000&q=85" alt="Restauranginteriör">
+<div>
+<div class="eyebrow">Vår filosofi</div>
+<h2>En smak av Italien.</h2>
+<p>På Vellora möter italienska traditioner modern gastronomi. Vi tror på noggrant utvalda råvaror, genuina smaker och en atmosfär där varje gäst känner sig välkommen.</p>
+<br>
+<p>Från handgjord pasta till eleganta desserter. Varje rätt berättar sin egen historia.</p>
+<a class="btn" href="#meny">VÅR MENY</a>
+</div>
+</div>
+</section>
+
+<section class="light" id="meny">
+<div class="container">
+<div class="center">
+<div class="eyebrow">Från vårt kök</div>
+<h2>Signaturrätter</h2>
+<p>Italienska klassiker med vår personliga prägel.</p>
+</div>
+
+<div class="menu">
+<article class="dish">
+<img src="https://images.unsplash.com/photo-1473093295043-cdd812d0e601?auto=format&fit=crop&w=800&q=85" alt="Italiensk pasta">
+<div class="dish-content">
+<h3>Pasta al Pesto</h3>
+<p>Färsk pasta, basilika, parmesan och pinjenötter.</p>
+<div class="price">229 kr</div>
+</div>
+</article>
+
+<article class="dish">
+<img src="https://images.unsplash.com/photo-1574071318508-1cdbab80d002?auto=format&fit=crop&w=800&q=85" alt="Italiensk pizza">
+<div class="dish-content">
+<h3>Pizza Margherita</h3>
+<p>San Marzano-tomater, mozzarella och färsk basilika.</p>
+<div class="price">189 kr</div>
+</div>
+</article>
+
+<article class="dish">
+<img src="https://images.unsplash.com/photo-1546833999-b9f581a1996d?auto=format&fit=crop&w=800&q=85" alt="Kötträtt">
+<div class="dish-content">
+<h3>Filetto di Manzo</h3>
+<p>Oxfilé med rostad potatis och rödvinssås.</p>
+<div class="price">349 kr</div>
+</div>
+</article>
+</div>
+
+<div class="menu-group">
+<h3>Antipasti · Förrätter</h3>
+<div class="menu-row"><div><strong>Bruschetta</strong><p>Tomat, vitlök och basilika.</p></div><strong>109 kr</strong></div>
+<div class="menu-row"><div><strong>Burrata</strong><p>Krämig burrata med tomater och olivolja.</p></div><strong>149 kr</strong></div>
+<div class="menu-row"><div><strong>Carpaccio</strong><p>Oxkött, ruccola och parmesan.</p></div><strong>159 kr</strong></div>
+</div>
+
+<div class="menu-group">
+<h3>Primi & Secondi · Huvudrätter</h3>
+<div class="menu-row"><div><strong>Risotto ai Funghi</strong><p>Krämig svamprisotto med parmesan.</p></div><strong>249 kr</strong></div>
+<div class="menu-row"><div><strong>Tagliatelle al Tartufo</strong><p>Färsk pasta med tryffel och parmesan.</p></div><strong>279 kr</strong></div>
+<div class="menu-row"><div><strong>Pizza Diavola</strong><p>Tomat, mozzarella och kryddig salami.</p></div><strong>219 kr</strong></div>
+</div>
+
+<div class="menu-group">
+<h3>Dolci · Desserter</h3>
+<div class="menu-row"><div><strong>Tiramisù</strong><p>Espresso, mascarpone och kakao.</p></div><strong>119 kr</strong></div>
+<div class="menu-row"><div><strong>Panna Cotta</strong><p>Vanilj och säsongens bär.</p></div><strong>109 kr</strong></div>
+<div class="menu-row"><div><strong>Gelato</strong><p>Italiensk glass.</p></div><strong>89 kr</strong></div>
+</div>
+</div>
+</section>
+
+<section id="galleri">
+<div class="container center">
+<div class="eyebrow">Atmosfären</div>
+<h2>En kväll på Vellora</h2>
+<div class="gallery">
+<img loading="lazy" src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=700&q=80" alt="Matsal">
+<img loading="lazy" src="https://images.unsplash.com/photo-1551183053-bf91a1d81141?w=700&q=80" alt="Pasta">
+<img loading="lazy" src="https://images.unsplash.com/photo-1552566626-52f8b828add9?w=700&q=80" alt="Restaurangmiljö">
+</div>
+</div>
+</section>
+
+<section class="booking" id="boka">
+<div class="container center">
+<div class="eyebrow">Reservation</div>
+<h2>Ditt bord väntar.</h2>
+<p>Planera din nästa kväll hos Vellora.</p>
+<form id="bookingForm">
+<div class="fields">
+<div>
+<label for="name">Namn</label>
+<input id="name" required placeholder="Ditt namn">
+</div>
+<div>
+<label for="email">E-post</label>
+<input id="email" type="email" required placeholder="Din e-post">
+</div>
+<div>
+<label for="date">Datum</label>
+<input id="date" type="date" required>
+</div>
+<div>
+<label for="time">Tid</label>
+<select id="time" required>
+<option value="">Välj tid</option>
+<option>17:00</option>
+<option>17:30</option>
+<option>18:00</option>
+<option>18:30</option>
+<option>19:00</option>
+<option>19:30</option>
+<option>20:00</option>
+<option>20:30</option>
+<option>21:00</option>
+</select>
+</div>
+<div class="full">
+<label for="guests">Antal gäster</label>
+<select id="guests" required>
+<option>1 person</option>
+<option selected>2 personer</option>
+<option>3 personer</option>
+<option>4 personer</option>
+<option>5 personer</option>
+<option>6 personer</option>
+<option>7 personer</option>
+<option>8 personer</option>
+</select>
+</div>
+<div class="full">
+<label for="message">Övriga önskemål</label>
+<textarea id="message" placeholder="Allergier eller särskilda önskemål"></textarea>
+</div>
+</div>
+<button class="btn" type="submit">BOKA BORD</button>
+<p style="font-size:12px;color:#bbb">Demoformulär. Ingen verklig bokning genomförs och inga uppgifter skickas eller sparas.</p>
+<div id="confirmation" role="status"></div>
+</form>
+</div>
+</section>
+
+<section>
+<div class="container info">
+<div>
+<h3>Öppettider</h3>
+<p>Måndag – Torsdag<br>17:00 – 22:00</p>
+<p>Fredag – Lördag<br>17:00 – 23:00</p>
+<p>Söndag: Stängt</p>
+</div>
+<div>
+<h3>Hitta oss</h3>
+<p>Stockholm, Sverige</p>
+<p>Fiktiv restaurang</p>
+</div>
+<div>
+<h3>Vellora</h3>
+<p>Italiensk passion.<br>Oförglömliga stunder.</p>
+</div>
+</div>
+</section>
+
+<footer>
+<p>VELLORA © 2026</p>
+<p>Fiktivt restaurangkoncept · Portfolio Project 003</p>
+<br>
+<p>DESIGNED BY</p>
+<strong>NOVEXARYN</strong>
+<p>BEYOND EXPECTATIONS.</p>
+</footer>
+
+<script>
+const date=document.getElementById('date');
+const today=new Date();
+date.min=today.getFullYear()+'-'+String(today.getMonth()+1).padStart(2,'0')+'-'+String(today.getDate()).padStart(2,'0');
+document.getElementById('bookingForm').addEventListener('submit',function(e){
+e.preventDefault();
+const selected=new Date(date.value+'T12:00:00');
+if(selected.getDay()===0){
+alert('Restaurangen är stängd på söndagar.');
+return;
+}
+const name=document.getElementById('name').value;
+const time=document.getElementById('time').value;
+const guests=document.getElementById('guests').value;
+const confirmation=document.getElementById('confirmation');
+confirmation.textContent='Tack '+name+'! Din demobokning för '+guests+' den '+date.value+' kl. '+time+' är registrerad i förhandsvisningen. Ingen verklig reservation har gjorts.';
+confirmation.style.display='block';
+this.reset();
+});
+</script>
+
+</body>
+</html>
+
